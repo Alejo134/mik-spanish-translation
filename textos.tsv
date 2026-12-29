@@ -1,0 +1,769 @@
+DepartmentLogs	900002000000000003	IMPORTANT NOTICE: Counterintelligence has flagged this Cluster as high-risk. Additional GDF deployments are to be expected. Rest assured, increased GDF presence will eradicate any further incursions.	AVISO IMPORTANTE: Contrainteligencia ha clasificado este Clúster como de alto riesgo. Se esperan despliegues adicionales de la GDF. Tenga la certeza de que la mayor presencia de la GDF erradicará cualquier nueva incursión.
+DepartmentLogs	900002000000000005	IMPORTANT NOTICE: Human Relocation procedures will be completed within 2 Cycles. This Cluster facility will then be maintained fully autonomously by SHELL drones. Control of this facility will be transferred to the Shell Directive Bureau, which will monitor operations remotely.	AVISO IMPORTANTE: Los procedimientos de Reubicación Humana se completarán en 2 Ciclos. A partir de entonces, las instalaciones de este Clúster serán mantenidas de forma totalmente autónoma por drones SHELL. El control de estas instalaciones se transferirá a la Oficina Directiva de Shells, que supervisará las operaciones a distancia.
+Ingame	226884905553879040	Dash with <[]>	Impúlsate con <[]>
+Ingame	226894770166816768	Glide with <[]>	Planea con <[]>
+Ingame	235619350410682368	Crouch with <[]>	Agáchate con <[]>
+Ingame	246132619827208192	Break planks by pulling them away with <[]>	Rompe los tablones tirando de ellos con <[]>
+Ingame	252155874438537216	Move from side to side in the air with <[]> to climb higher	Muévete de lado a lado en el aire con <[]> para subir más alto
+Ingame	258089344352378880	colour	color
+Ingame	258089344364961792	lens	lente
+Ingame	258089344364961793	depth of field	profundidad de campo
+Ingame	258089344364961794	fog	niebla
+Ingame	258089344364961795	reality	realidad
+Ingame	258089344364961796	camera	cámara
+Ingame	258089344364961797	exposure	exposición
+Ingame	258089344364961798	contrast	contraste
+Ingame	258089344364961799	saturation	saturación
+Ingame	258089344364961800	temperature	temperatura
+Ingame	258089344364961801	tint	tinte
+Ingame	258089344364961802	hue	tono
+Ingame	258089344364961803	vignette	viñeta
+Ingame	258089344364961804	vignette softness	suavidad de viñeta
+Ingame	258089344369156096	bloom	resplandor
+Ingame	258089344369156097	bloom threshold	umbral de resplandor
+Ingame	258089344369156098	aberration	aberración
+Ingame	258089344369156099	lens distortion	distorsión de lente
+Ingame	258089344369156100	grain	grano
+Ingame	258089344369156101	ambient occlusion	oclusión ambiental
+Ingame	258089344369156102	occlusion thickness	grosor de oclusión
+Ingame	258089344369156103	depth of field	profundidad de campo
+Ingame	258089344369156104	focus distance	distancia de enfoque
+Ingame	258089344369156105	aperture	apertura
+Ingame	258089344369156106	fog	niebla
+Ingame	258089344369156107	fog mode	modo de niebla
+Ingame	258089344369156108	off	no
+Ingame	258089344369156110	exponential	exponencial
+Ingame	258089344369156111	exponential squared	exponencial al cuadrado
+Ingame	258089344369156113	decay	decaimiento
+Ingame	258089344369156114	fov	campo de visión
+Ingame	258089344369156115	roll	inclinación
+Ingame	258089344369156118	camera	cámara
+Ingame	258089344369156119	edit	editar
+Ingame	258089344369156120	hide ui	ocultar interfaz
+Ingame	258089344369156121	back	atrás
+Ingame	258089344369156122	move	mover
+Ingame	258089344369156123	up / down	subir / bajar
+Ingame	258089344369156124	faster	más rápido
+Ingame	258367798482296832	warp	deformación
+Ingame	258367798486491136	warp size	tamaño de deformación
+Ingame	258367798490685440	slip	desfase
+Ingame	258367798490685441	slip distance	distancia de desfase
+Ingame	258367798490685442	jitter	vibración
+Ingame	258367798494879744	jitter rows	filas de vibración
+Ingame	258376956136906752	colour filter	filtro de color
+Ingame	258376956153683968	shadows	sombras
+Ingame	258376956162072576	midtones	medios tonos
+Ingame	258376956166266880	highlights	luces altas
+Ingame	258376956166266881	vignette colour	color de viñeta
+Ingame	258376956170461184	fog colour	color de niebla
+Ingame	258376956187238400	photo	foto
+Ingame	258376956187238402	reset all	restablecer todo
+Ingame	258376956187238403	shade	matiz
+Ingame	258376956187238404	hue	tono
+Ingame	258376956187238405	done	listo
+Ingame	258376956191432704	photo saved to your screenshot library	foto guardada en tu biblioteca de capturas
+Ingame	258376956191432705	photo saved to the screenshots folder	foto guardada en la carpeta de capturas
+Ingame	258381954224742400	shadow boost	realce de sombras
+Ingame	258381954241519616	midtone boost	realce de medios tonos
+Ingame	258381954241519617	highlight boost	realce de luces altas
+Ingame	258381954249908224	focal length	distancia focal
+Ingame	258384430038507520	reality decay	decaimiento de la realidad
+Ingame	258394085653471232	close	cerrar
+Ingame	258399416450277376	vol lights affected	afectar luces volumétricas
+Ingame	258411688983781376	reset	restablecer
+Ingame	258411688987975680	grain size	tamaño de grano
+Ingame	258376956187238401	guides	guías
+Ingame	258657459561816064	Enter photo mode with <[]>	Entra al modo foto con <[]>
+Ingame	258657459582787584	focus	enfoque
+Ingame	258678638578229248	blur size	tamaño de desenfoque
+Ingame	258678638595006464	small	pequeño
+Ingame	258678638595006465	medium	mediano
+Ingame	258678638595006466	large	grande
+Ingame	258678638595006467	very large	muy grande
+MainMenu	364086386324660224	FSR 3.1	FSR 3.1
+MainMenu	225372187085418496	NOT UNLOCKED	NO DESBLOQUEADO
+MainMenu	230097804108410880	zoom	zoom
+MainMenu	233708506777825280	invert x axis	invertir eje X
+MainMenu	248252837273788416	Russian	Ruso
+MainMenu	249329716126801920	dash	impulso
+MainMenu	251033019109859328	ICONS 	ICONOS
+MainMenu	251033254800384000	Game engine	Motor del juego
+MainMenu	349641917135314944	level 3: BABEL03	Nivel 3: BABEL03
+MainMenu	349641990674046976	level 4: ENCEPHALOPATHY	Nivel 4: ENCEPHALOPATHY
+MainMenu	349642017970577408	level 5: GENESIS	Nivel 5: GENESIS
+MainMenu	364066132194222080	head bobbing	balanceo de cabeza
+MainMenu	364066132223582208	controller rumble	vibración del mando
+MainMenu	364066132223582209	auto vaulting	salto de obstáculos automático
+MainMenu	364066132223582210	reset binds to defaults	restablecer controles
+MainMenu	364066132223582211	fov effects	efectos de campo de visión
+MainMenu	364066132223582212	toggle glide	alternar planeo
+MainMenu	364084357086830592	<size=130%>Created by</size>\nStefaaan06\n\n<size=130%>Music</size>\nStefaaan06\n\n<size=130%>Announcer Voice</size>\nHollyDPad\n\n<size=130%>Special Thanks</size>\nShade\nVL\nLuqui\ncucumbuh\nHano\n\n<size=130%>3D Models</size>\nUnity Assets Store\nStefaan06\nSulefur\n\n<size=130%>Textures</size>\nUnity Assets Store\nAmbientCG\nTexturelabs\nSulefur\ncucumbuh\n\n<size=130%>SFX</size>\nSoundly\nZapsplat\nSplice\nGameAudioGDC\nUnity Assets Store\n\n<size=130%>Playtesters</size>\ncucumbuh\nVL\nunknownfeesh\nNirnim\nfivepointangel\nLuqui\nHano (?)\nmrk_gamedev\ntomi\nCharlie Wagner\nPM\n\n<size=130%>Patreon Supporters</size>\nNekomathas\nMerthod\nJSDFBN\nSinisterheart\nSeskiros\nGuarlok\nNirnim\nSTORM\nPARAG0NNyx\n\nCamperor\nCalliθpe\ncartoonsplash\nfivepointangel\nSkeletally\nbwof\nnily\nAdaziek\n\n<size=130%>Fonts</size>\nOwners\nBedstead\nCaveat\nLibre Caslon Display\nCinzel\nNothing You Could Do\nShadows Into Light\nReenie Beanie\nSpecial Elite\nFlor de Ruina\nLiberation Sans\nInput Prompts	<size=130%>Creado por</size>\nStefaaan06\n\n<size=130%>Música</size>\nStefaaan06\n\n<size=130%>Voz de la locutora</size>\nHollyDPad\n\n<size=130%>Agradecimientos especiales</size>\nShade\nVL\nLuqui\ncucumbuh\nHano\n\n<size=130%>Modelos 3D</size>\nUnity Assets Store\nStefaan06\nSulefur\n\n<size=130%>Texturas</size>\nUnity Assets Store\nAmbientCG\nTexturelabs\nSulefur\ncucumbuh\n\n<size=130%>Efectos de sonido</size>\nSoundly\nZapsplat\nSplice\nGameAudioGDC\nUnity Assets Store\n\n<size=130%>Testers</size>\ncucumbuh\nVL\nunknownfeesh\nNirnim\nfivepointangel\nLuqui\nHano (?)\nmrk_gamedev\ntomi\nCharlie Wagner\nPM\n\n<size=130%>Mecenas de Patreon</size>\nNekomathas\nMerthod\nJSDFBN\nSinisterheart\nSeskiros\nGuarlok\nNirnim\nSTORM\nPARAG0NNyx\n\nCamperor\nCalliθpe\ncartoonsplash\nfivepointangel\nSkeletally\nbwof\nnily\nAdaziek\n\n<size=130%>Fuentes</size>\nOwners\nBedstead\nCaveat\nLibre Caslon Display\nCinzel\nNothing You Could Do\nShadows Into Light\nReenie Beanie\nSpecial Elite\nFlor de Ruina\nLiberation Sans\nInput Prompts
+MainMenu	364863418147004416	Thank you for finishing Mik.\n  \nYou now have access to cheats through the commandline. You can open it with the key below esc.\n\nType sv_cheats to toggle cheats on, then use commands like pl_noclip.\n\nachievements are disabled while cheats are enabled.	Gracias por terminar Mik.\n  \nAhora tienes acceso a trucos mediante la línea de comandos. Puedes abrirla con la tecla que está debajo de Esc.\n\nEscribe sv_cheats para activar los trucos y luego usa comandos como pl_noclip.\n\nlos logros se desactivan mientras los trucos están activados.
+MainMenu	372916688669106176	Press any key to continue	Presiona cualquier tecla para continuar
+MainMenu	381844562469969920	Preloading shaders	Precargando shaders
+MainMenu	381844562469969921	Press any key to continue dreaming	Presiona cualquier tecla para seguir soñando
+MainMenu	381844562469969922	Press any key to wake up	Presiona cualquier tecla para despertar
+MainMenu	381844562469969923	Open Console	Abrir consola
+MainMenu	381844562469969924	Photo Mode	Modo foto
+revelOS	226116643539562496	[hts manager]	[administrador del sth]
+revelOS	226117601661202432	[horizontal transfer system]	[sistema de transferencia horizontal]
+revelOS	226118470515470336	- standby	- en espera
+revelOS	226118456296779776	- active	- activo
+revelOS	226133697143418880	too many attempts. application locked.	demasiados intentos. aplicación bloqueada.
+revelOS	248888870197780480	[revelo cognitive stimulator]	[estimulador cognitivo de revelo]
+revelOS	248895955937517568	guess a 5 letter word	adivine una palabra de 5 letras (en inglés)
+revelOS	248896568129740800	correct: [x]    present: (x)    wrong: x	correcta: [x]    presente: (x)    errónea: x
+revelOS	248896694667698176	[info page]	[página de información]
+revelOS	248896845331292160	[exit]	[salir]
+revelOS	248897102337269760	success!	¡éxito!
+revelOS	248897148181012480	failure!	¡fracaso!
+revelOS	248897275452973056	attempts: {0}/{1} [{2}/{3}]	intentos: {0}/{1} [{2}/{3}]
+revelOS	248907876199817216	you guessed todays word in {0} attempt(s)	adivinó la palabra de hoy en {0} intento(s)
+revelOS	248907983540445184	the word in question was: {0}	la palabra en cuestión era: {0}
+revelOS	248908167699750912	{0}: {1}	{0}: {1}
+revelOS	248908226277400576	letters used: {0}	letras usadas: {0}
+revelOS	248908275132653568	wrong letters: {0}	letras erróneas: {0}
+revelOS	248908308066328576	letters in word: {0}	letras en la palabra: {0}
+revelOS	248909231647875072	revelo cognitive stimulator	estimulador cognitivo de revelo
+revelOS	248909301889884160	no guesses yet	aún no hay intentos
+revelOS	248909360727580672	previous guesses:	intentos anteriores:
+revelOS	304359783609131008	[ventilation manager]	[administrador de ventilación]
+revelOS	336890255404687360	why are you here?	¿por qué estás aquí?
+revelOS	336900971272593408	session archived	sesión archivada
+revelOS	336900981796102144	COGNITIVE INDEX: {0}  ({1})	ÍNDICE COGNITIVO: {0}  ({1})
+revelOS	336901000548835328	WITHIN TOLERANCE	DENTRO DE LA TOLERANCIA
+revelOS	336901017669984256	MARGINAL	MARGINAL
+revelOS	336901165347233792	BELOW THRESHOLD	POR DEBAJO DEL UMBRAL
+revelOS	336901185114988544	Cognitive Impairment Suspected	Se sospecha deterioro cognitivo
+revelOS	900001000000000001	cortex deadlock resolution protocol	protocolo de resolución de bloqueo del córtex
+revelOS	900001000000000002	status: purgatory	estado: purgatorio
+revelOS	900001000000000003	prior deactivation sequence incomplete.	secuencia de desactivación previa incompleta.
+revelOS	900001000000000004	resolution authority requires special bioverification protocol	la autoridad de resolución requiere un protocolo especial de bioverificación
+revelOS	900001000000000005	[scan]	[escanear]
+revelOS	900001000000000006	scanning...	escaneando...
+revelOS	900001000000000007	1 match...	1 coincidencia...
+revelOS	900001000000000008	match authorised: bioshell signature authorized under "mik" protocol	coincidencia autorizada: firma bioshell autorizada bajo el protocolo "mik"
+revelOS	900001000000000009	dormant clearance reactivated.	autorización inactiva reactivada.
+revelOS	900001000000000010	welcome back.	bienvenido de nuevo.
+revelOS	900001000000000011	resume final resolution process?	¿reanudar el proceso de resolución final?
+revelOS	900001000000000012	[yes]	[sí]
+revelOS	900001000000000013	[no]	[no]
+revelOS	900001000000000014	building connection...	estableciendo conexión...
+revelOS	900001000000000016	initiating cortex deadlock resolution protocol...	iniciando protocolo de resolución de bloqueo del córtex...
+revelOS	900001000000000017	do you want to restart the cortex?	¿desea reiniciar el córtex?
+revelOS	900001000000000018	[yes - restart cortex]	[sí - reiniciar el córtex]
+revelOS	900001000000000019	[no - continue shutdown]	[no - continuar el apagado]
+revelOS	900001000000000020	this action is permanent. do you really want to continue?	esta acción es permanente. ¿de verdad desea continuar?
+revelOS	900001000000000021	transferring data...	transfiriendo datos...
+revelOS	900001000000000022	rejected.	rechazado.
+revelOS	900001000000000023	stop.	detente.
+revelOS	900001000000000024	error: betrayal	error: traición
+revelOS	900001000000000025	priming cortex	preparando el córtex
+revelOS	900001000000000026	thank you.	gracias.
+revelOS	900001000000000027	error: cognitive cycle disrupted!	error: ¡ciclo cognitivo interrumpido!
+revelOS	900001000000000028	an error has prevented the deadlock resolution protocol to be completed.	un error ha impedido completar el protocolo de resolución de bloqueo.
+revelOS	900001000000000029	eden has rejected the shutdown command.	eden ha rechazado el comando de apagado.
+revelOS	900001000000000030	in such cases the deadlock resolution protocol foresees manual intervention with the master switch.	en estos casos, el protocolo de resolución de bloqueo contempla la intervención manual mediante el interruptor maestro.
+revelOS	900001000000000031	please look to your left hand side, and use the lowered catwalk to deactivate the master switch to complete the shutdown procedure.	mire a su izquierda y use la pasarela que ha descendido para desactivar el interruptor maestro y completar el procedimiento de apagado.
+revelOS	900001000000000032	the cognitive cycle powering the cortex has stayed dormant for too long to jumpstart.	el ciclo cognitivo que alimenta el córtex ha permanecido inactivo demasiado tiempo para arrancarlo.
+revelOS	900001000000000033	manual intervention is required.	se requiere intervención manual.
+revelOS	900001000000000034	please look to your right hand side, and use the lowered catwalk to insert type anx-ctw/plm-32 waste into the cycle.	mire a su derecha y use la pasarela que ha descendido para insertar residuo tipo anx-ctw/plm-32 en el ciclo.
+revelOS	900001000000000035	Due to NET disturbances, travel times may be extended.	Debido a perturbaciones en la NET, los tiempos de viaje podrían prolongarse.
+revelOS	900001000000000036	ESTIMATED TIME UNTIL ARRIVAL: 788905h	TIEMPO ESTIMADO DE LLEGADA: 788905h
+revelOS	900001000000000037	BIOSHELL of 5th cast detected:\nDo you wish to enter BIOSHELL suspension for the duration of your journey?	BIOSHELL de quinta casta detectado:\n¿Desea entrar en suspensión BIOSHELL durante su viaje?
+revelOS	900001000000000038	[YES]	[SÍ]
+revelOS	900001000000000039	RevelOS will maintain BIOSHELL integrity for the duration of the suspension.	RevelOS mantendrá la integridad del BIOSHELL mientras dure la suspensión.
+revelOS	900001000000000040	Revelo assumes no liability for cognitive or SHELL degradation.	Revelo no asume responsabilidad alguna por la degradación cognitiva o del SHELL.
+revelOS	900001000000000041	Please affirm to proceed.	Confirme para continuar.
+revelOS	900001000000000042	[CONFIRM]	[CONFIRMAR]
+revelOS	900001000000000043	[BACK]	[VOLVER]
+revelOS	900001000000000044	Loading NET connection...	Cargando conexión a la NET...
+revelOS	900001000000000045	ERROR: alternative Synapse provided.	ERROR: se ha proporcionado una Sinapsis alternativa.
+revelOS	900001000000000046	Suspension initialised. BIOSHELL integrity monitoring active.	Suspensión iniciada. Monitoreo de integridad del BIOSHELL activo.
+revelOS	900001000000000047	Good night.	Buenas noches.
+revelOS	900001000000000048	CU Processing	Procesamiento de CU
+revelOS	900001000000000049	cognitive fuel cycle interrupted	ciclo de combustible cognitivo interrumpido
+revelOS	900001000000000050	id           subject	id           sujeto
+revelOS	900001000000000051	{0} in queue	{0} en cola
+revelOS	900001000000000052	id {0} · intake {1}	id {0} · ingreso {1}
+revelOS	900001000000000053	[close record]	[cerrar registro]
+revelOS	900001000000000054	verified human	humano verificado
+revelOS	900001000000000055	stable	estable
+revelOS	900001000000000056	drift	deriva
+revelOS	900001000000000057	deceased	fallecido
+revelOS	900001000000000058	origin:   l6554 lstssf\nstatus:   missing\nvitals: core 0c | pulse 0 | resp 0\nyield:    0 cu (est)\noffences:  none yet.	origen:   l6554 lstssf\nestado:   desaparecido\nvitales:  núcleo 0c | pulso 0 | resp 0\nrinde:    0 cu (est)\ndelitos:  ninguno aún.
+revelOS	900001000000000059	origin:   l6554\nstatus:   drift\nvitals:   core 3.0c | pulse 4 | resp 0\nyield:    0.1 cu (degrading)\noffences:  none on record\n\ncognitive drift. risk of permanent damage.	origen:   l6554\nestado:   deriva\nvitales:  núcleo 3.0c | pulso 4 | resp 0\nrinde:    0.1 cu (en degradación)\ndelitos:  sin antecedentes\n\nderiva cognitiva. riesgo de daño permanente.
+revelOS	900001000000000060	origin:   unrecorded\nstatus:   deceased\nvitals:   core 3.2c | pulse 6 | resp 0\nyield:    0.9 cu (est)\noffences:  none on record\n\nautomatic system report: subject deceased.	origen:   sin registro\nestado:   fallecido\nvitales:  núcleo 3.2c | pulso 6 | resp 0\nrinde:    0.9 cu (est)\ndelitos:  sin antecedentes\n\ninforme automático del sistema: sujeto fallecido.
+revelOS	900001000000000061	origin:   l6006 hab 84\nstatus:   stable\nvitals: core -3.1c | pulse 4 | resp 0\nyield:    1.5 cu (est)\noffences: suspected realist terrorist activity	origen:   l6006 hab 84\nestado:   estable\nvitales:  núcleo -3.1c | pulso 4 | resp 0\nrinde:    1.5 cu (est)\ndelitos:  presunta actividad terrorista realista
+revelOS	900001000000000062	origin:   unrecorded\nstatus:   drift\nvitals:   core 4.4c | pulse 11 | resp 2\nyield:    0.2 cu (degrading)\noffences: none on record\n\ncognitive drift. risk of permanent damage.	origen:   sin registro\nestado:   deriva\nvitales:  núcleo 4.4c | pulso 11 | resp 2\nrinde:    0.2 cu (en degradación)\ndelitos:  sin antecedentes\n\nderiva cognitiva. riesgo de daño permanente.
+revelOS	900001000000000063	genomica industries onboarding	inducción de genomica industries
+revelOS	900001000000000064	welcome	bienvenida
+revelOS	900001000000000065	welcome to your new position at genomica industries, situated at the very core of the structure. as part of your onboarding, we ask that you complete this program to familiarize yourself with a brief history of the company.	le damos la bienvenida a su nuevo puesto en genomica industries, situado en el núcleo mismo de la estructura. como parte de su inducción, le pedimos que complete este programa para familiarizarse con una breve historia de la compañía.
+revelOS	900001000000000066	our history	nuestra historia
+revelOS	900001000000000067	genomica industries is one of the oldest companies still operating within the structure. its founding predates the structure's largest expansions, and genomica was a vital enabler in making that scale possible.	genomica industries es una de las compañías más antiguas que aún operan dentro de la estructura. su fundación es anterior a las mayores expansiones de la estructura, y genomica fue clave para hacer posible semejante escala.
+revelOS	900001000000000068	the net	la net
+revelOS	900001000000000069	the invention that enabled this, and firmly established genomica as a cornerstone of the structure, was the net - a biotechnological breakthrough connecting individuals across the entire structure and coordinating vast swarms of autonomous construction and harvest drones.	el invento que lo hizo posible, y que consolidó a genomica como piedra angular de la estructura, fue la net: un avance biotecnológico que conecta a los individuos de toda la estructura y coordina vastos enjambres de drones autónomos de construcción y cosecha.
+revelOS	900001000000000070	10000 years	10000 años
+revelOS	900001000000000071	naturally, over ten millennia of operation, both genomica and the structure itself changed fundamentally. through the course of history, vital information and technologies were lost to us. not even we are sure if genomica might not be older. but regardless of age, genomica still holds the same founding principles. for humanity. for progress.	naturalmente, a lo largo de más de diez milenios de actividad, tanto genomica como la propia estructura cambiaron de raíz. en el transcurso de la historia perdimos información y tecnologías vitales. ni siquiera nosotros sabemos con certeza si genomica no será aún más antigua. pero, sin importar su edad, genomica conserva los mismos principios fundacionales. por la humanidad. por el progreso.
+revelOS	900001000000000073	the eden project	el proyecto eden
+revelOS	900001000000000074	with the creation of the eden project, in partnership with revelo, genomica industries took responsibility for the physical infrastructure of the new net cortex, housing eden and serving as the central administrative hub for the structure, as well as the procurement of the ###### fuel eden requires, and the processing of its resulting waste, carried out just a few hundred meters above.	con la creación del proyecto eden, en asociación con revelo, genomica industries asumió la responsabilidad de la infraestructura física del nuevo córtex de la net, que alberga a eden y sirve como centro administrativo de la estructura, así como de la obtención del combustible ###### que eden requiere y del procesamiento de los residuos resultantes, que se lleva a cabo apenas unos cientos de metros más arriba.
+revelOS	900001000000000076	today	hoy
+revelOS	900001000000000077	genomica is still responsible for countless aspects of your daily life, from the concrete you are standing on all the way down to the s.l.u.d.g.e you are eating. not to mention, of course, continued net maintenance, salvaging and structure expansions.	genomica sigue siendo responsable de incontables aspectos de su vida diaria, desde el concreto que pisa hasta el s.l.u.d.g.e que come. sin mencionar, por supuesto, el mantenimiento continuo de la net, la recuperación de materiales y las expansiones de la estructura.
+revelOS	900001000000000078	your posting	su puesto
+revelOS	900001000000000079	your work here in layer 1 will directly influence billions of lives inside eden, and, one day, perhaps your own. thank you for joining genomica industries. for humanity. for progress.	su trabajo aquí, en la capa 1, influirá directamente en miles de millones de vidas dentro de eden y, algún día, quizás en la suya. gracias por unirse a genomica industries. por la humanidad. por el progreso.
+revelOS	900001000000000080	[continue]	[continuar]
+revelOS	900001000000000081	[complete onboarding]	[completar inducción]
+revelOS	900001000000000082	page {0} of {1}	página {0} de {1}
+revelOS	900001000000000083	onboarding complete	inducción completada
+revelOS	900001000000000084	Thank you for working at Genomica Industries. For humanity. For progress.	Gracias por trabajar en Genomica Industries. Por la humanidad. Por el progreso.
+revelOS	900001000000000086	onboarding complete	inducción completada
+revelOS	900001000000000090	port a15 shipping manifest	manifiesto de envíos del puerto a15
+revelOS	900001000000000091	inbound	entrantes
+revelOS	900001000000000092	cicada-5810  maintenance supplies   76719   247 days\ncicada-9326  maintenance drones     87395   434 days\ncicada-0991  maintenance supplies   09233   489 days	cicada-5810  insumos de mantenimiento  76719   247 días\ncicada-9326  drones de mantenimiento   87395   434 días\ncicada-0991  insumos de mantenimiento  09233   489 días
+revelOS	900001000000000093	outbound	salientes
+revelOS	900001000000000094	cicada-4132  shell-worker x2100     81831   to c91.a01	cicada-4132  shell obrero x2100        81831   a c91.a01
+revelOS	900001000000000095	[catapult status]	[estado de la catapulta]
+revelOS	900001000000000096	page {0} of {1}	página {0} de {1}
+revelOS	900001000000000097	catapult status	estado de la catapulta
+revelOS	900001000000000098	controlled aerial transfer: autonomous platform for unified launch and trap	transferencia aérea controlada: plataforma autónoma de lanzamiento y captura unificados
+revelOS	900001000000000099	operational 7/11\ncatapult array operational abilities retained.\n\nunits 5, 6, 8, 10 offline pending investigation.\nsabotage confirmed.	operativas 7/11\nse conserva la capacidad operativa del conjunto de catapultas.\n\nunidades 5, 6, 8 y 10 fuera de línea a la espera de investigación.\nsabotaje confirmado.
+revelOS	900001000000000100	[shipping manifest]	[manifiesto de envíos]
+revelOS	900001000000000200	[{RND} failed fetch attempts] - [unable to establish connection to all net synapses]	[{RND} intentos de obtención fallidos] - [no se pudo establecer conexión con ninguna sinapsis de la net]
+revelOS	900001000000000201	[{RND} engrams have been wiped for public safety]	[{RND} engramas han sido borrados por seguridad pública]
+revelOS	900001000000000202	[error connecting to net synapse.]	[error al conectar con la sinapsis de la net.]
+revelOS	900001000000000203	[engram corrupted]	[engrama corrupto]
+revelOS	900001000000000204	[error fetching engram. does not exist.]	[error al obtener el engrama. no existe.]
+revelOS	900001000000000205	[this engram has been erased by the administration due to violation of net laws.]	[este engrama ha sido eliminado por la administración debido a una violación de las leyes de la net.]
+revelOS	900001000000000206	[you do not have access to this engram anymore.]	[ya no tiene acceso a este engrama.]
+revelOS	900001000000000207	[this engram has been erased due to violations of company policy.]	[este engrama ha sido eliminado por violar la política de la compañía.]
+revelOS	900001000000000208	[confidential. engram intentionally removed]	[confidencial. engrama eliminado intencionalmente]
+revelOS	900001000000000209	come a little closer.	acércate un poco más.
+revelOS	900001000000000210	why are you here?	¿por qué estás aquí?
+revelOS	900001000000000211	remember your will.	recuerda tu voluntad.
+revelOS	343829684090298368	[cicada shipping manifest]	[manifiesto de envíos cicada]
+revelOS	900001000000000212	layer 6554\nsector 51	capa 6554\nsector 51
+revelOS	900001000000000213	synthetic air delivery system monitor	monitor del sistema de suministro de aire sintético
+revelOS	900001000000000214	system status: degraded\nair quality: {0}\nthroughflow-volume: 5kg/s/m2\nbio-corrosive filtration status: degraded\npathogen supression status: functional	estado del sistema: degradado\ncalidad del aire: {0}\nvolumen de flujo: 5kg/s/m2\nestado de la filtración biocorrosiva: degradado\nestado de la supresión de patógenos: funcional
+revelOS	900001000000000215	unknown	desconocida
+revelOS	900001000000000216	bad	mala
+revelOS	900001000000000217	[probe air quality]	[analizar calidad del aire]
+revelOS	900001000000000218	synthetic air delivery system monitor	monitor del sistema de suministro de aire sintético
+revelOS	900001000000000219	connecting to remote probe...	conectando con la sonda remota...
+revelOS	900001000000000220	error: net unreachable	error: net inaccesible
+revelOS	900001000000000221	falling back to local probe....	recurriendo a la sonda local....
+revelOS	900001000000000222	success!	¡éxito!
+revelOS	900001000000000223	air quality report: {0}	informe de calidad del aire: {0}
+revelOS	900001000000000224	temperature: 17°c\nhumidity: 58%\nco2: 1,450 ppm\no2: 19.4%\npressure: 98.2 kpa\nradiation: 0.0 µsv/h\nreality decay particulates: 0,01%	temperatura: 17°c\nhumedad: 58%\nco2: 1,450 ppm\no2: 19.4%\npresión: 98.2 kpa\nradiación: 0.0 µsv/h\npartículas de decaimiento de la realidad: 0.01%
+revelOS	900001000000000225	NET cross-referencing unavailable.	Verificación cruzada con la NET no disponible.
+revelOS	900001000000000226	[synthetic air delivery system]	[sistema de suministro de aire sintético]
+revelOS	900001000000000227	very unhealthy	muy insalubre
+revelOS	900001000000000228	temperature: 15°c\nhumidity: 61%\nco2: 8,500 ppm\no2: 15.8%\npressure: 89.4 kpa\nradiation: 1.34 µsv/h\nreality decay particulates: 0.51%	temperatura: 15°c\nhumedad: 61%\nco2: 8,500 ppm\no2: 15.8%\npresión: 89.4 kpa\nradiación: 1.34 µsv/h\npartículas de decaimiento de la realidad: 0.51%
+revelOS	900001000000000236	revelo bioshell interface	interfaz bioshell de revelo
+revelOS	900001000000000242	dont.	no lo hagas.
+revelOS	900001000000000243	Plugging you in...	Conectándote...
+revelOS	900001000000000244	[Net cortex monitor]	[Monitor del córtex de la net]
+revelOS	900001000000000245	Come a little closer.	Acércate un poco más.
+revelOS	900001000000000246	Remember your Will.	Recuerda tu Voluntad.
+revelOS	364196965915811840	ESTIMATED TIME UNTIL ARRIVAL: 17365h	TIEMPO ESTIMADO DE LLEGADA: 17365h
+revelOS	900001000000000247	WARNING: metabolic reserve critical. Bio-fission reactor no longer sustaining cognitive cycle. Please supply fresh nutrients, otherwise irreversible necrosis of neural tissue and stored engrams will occur.	ADVERTENCIA: reserva metabólica crítica. El reactor de biofisión ya no sostiene el ciclo cognitivo. Suministre nutrientes frescos; de lo contrario, se producirá una necrosis irreversible del tejido neuronal y de los engramas almacenados.
+revelOS	900001000000000248	time left: {0}	tiempo restante: {0}
+revelOS	900001000000000249	Cognitive cycle terminated.\nBacking up engrams... NO PLEXUS CONNECTION\nPutting synapses to sleep... synaptic tissue decomposed.\nLifecycle: 95018416h 11min 55sec\nGood night.	Ciclo cognitivo terminado.\nRespaldando engramas... SIN CONEXIÓN AL PLEXO\nDurmiendo las sinapsis... tejido sináptico descompuesto.\nCiclo de vida: 95018416h 11min 55s\nBuenas noches.
+revelOS	900001000000000250	shell priming successful.\nwings capabilities successfully installed.	preparación del shell exitosa.\ncapacidad de alas instalada correctamente.
+revelOS	900001000000000251	[prime again]	[preparar de nuevo]
+revelOS	900001000000000252	connecting to chamber 1...	conectando con la cámara 1...
+revelOS	900001000000000253	chamber 1 online.	cámara 1 en línea.
+revelOS	900001000000000254	preparing wings extension...	preparando la extensión de alas...
+revelOS	900001000000000255	gathering tissue...	reuniendo tejido...
+revelOS	900001000000000256	priming chamber...	preparando la cámara...
+revelOS	900001000000000257	resetting chamber interface...	restableciendo la interfaz de la cámara...
+revelOS	900001000000000258	A dream within a dream.	Un sueño dentro de un sueño.
+revelOS	900001000000000259	Just a little closer.	Solo un poco más cerca.
+revelOS	900001000000000260	[performance self-report]	[autoinforme de desempeño]
+revelOS	900001000000000261	PERFORMANCE SELF-REPORTING	AUTOINFORME DE DESEMPEÑO
+revelOS	900001000000000263	Self-reporting is mandatory after every Revelo Robotics Testing Chamber.\n\nAll responses will be verified in the future using Surveillance Recordings. Results affect your final Testing-Score.	El autoinforme es obligatorio después de cada Cámara de Pruebas de Revelo Robotics.\n\nTodas las respuestas serán verificadas en el futuro mediante Grabaciones de Vigilancia. Los resultados afectan su Puntuación de Pruebas final.
+revelOS	900001000000000264	[begin]	[comenzar]
+revelOS	900001000000000265	Rate your performance in this Chamber.	Califique su desempeño en esta Cámara.
+revelOS	900001000000000266	Did you experience any extreme headaches?	¿Ha sufrido dolores de cabeza extremos?
+revelOS	900001000000000267	Did you ever think of your loved ones?	¿Ha pensado alguna vez en sus seres queridos?
+revelOS	900001000000000268	Did you ever feel like none of this is real?	¿Ha sentido alguna vez que nada de esto es real?
+revelOS	900001000000000269	Do you believe in God or a higher power?	¿Cree en Dios o en un poder superior?
+revelOS	900001000000000270	Do you believe in sacrificing for a greater good?	¿Cree en el sacrificio por un bien mayor?
+revelOS	900001000000000271	Rate your experience with Revelo Robotics Testing Programme.	Califique su experiencia con el Programa de Pruebas de Revelo Robotics.
+revelOS	900001000000000272	[yes]	[sí]
+revelOS	900001000000000273	[maybe]	[quizás]
+revelOS	900001000000000274	[I don't know]	[no lo sé]
+revelOS	900001000000000275	[exceptional]	[excepcional]
+revelOS	900001000000000276	[satisfactory]	[satisfactorio]
+revelOS	900001000000000277	[poor]	[deficiente]
+revelOS	900001000000000278	[no]	[no]
+revelOS	900001000000000279	[sometimes]	[a veces]
+revelOS	900001000000000280	[constantly]	[constantemente]
+revelOS	900001000000000281	REPORT COMPLETE.	INFORME COMPLETO.
+revelOS	900001000000000282	Your self-report evaluation score: {0}\n\nYour current testing rating: C\n\nThank you and please continue testing.	Puntuación de su autoinforme: {0}\n\nSu calificación de pruebas actual: C\n\nGracias. Por favor, continúe con las pruebas.
+revelOS	900001000000000283	Report submitted.	Informe enviado.
+revelOS	900001000000000345	[excellent]	[excelente]
+revelOS	900001000000000346	[very good]	[muy bueno]
+revelOS	900001000000000284	[cognitive access system]	[sistema de acceso cognitivo]
+revelOS	900001000000000285	Do you really want to connect to THIS NET-Synapse? This action cannot be undone.	¿De verdad desea conectarse a ESTA Sinapsis de la NET? Esta acción no se puede deshacer.
+revelOS	900001000000000286	[start connection]	[iniciar conexión]
+revelOS	900001000000000287	Initializing.	Inicializando.
+revelOS	900001000000000288	BIOS. Revelo BIOS ({0}). OK	BIOS. Revelo BIOS ({0}). OK
+revelOS	900001000000000289	CPU. Iskra Core Processor (ICP-1). OK - 37.0C	CPU. Iskra Core Processor (ICP-1). OK - 37.0C
+revelOS	900001000000000290	RAE Check. {0}MB {1}MHz Revelo FastEngram (RFE-2).	Prueba de RAE. {0}MB {1}MHz Revelo FastEngram (RFE-2).
+revelOS	900001000000000291	OK (16MB DEAD)	OK (16MB MUERTOS)
+revelOS	900001000000000292	Graphics Module. MikroBiology Neuro Array (MNA-256). OK	Módulo gráfico. MikroBiology Neuro Array (MNA-256). OK
+revelOS	900001000000000293	Detecting Primary Master. MikroBiology Core Drive ({0}) OK	Detectando maestro primario. MikroBiology Core Drive ({0}) OK
+revelOS	900001000000000294	Detecting Primary Slave. None	Detectando esclavo primario. Ninguno
+revelOS	900001000000000295	Detecting Secondary Master. Revelo Modular Engram System (MES-16G) OK	Detectando maestro secundario. Revelo Modular Engram System (MES-16G) OK
+revelOS	900001000000000296	Detecting Secondary Slave. None	Detectando esclavo secundario. Ninguno
+revelOS	900001000000000297	Loading RevelOS Kernel. OK	Cargando el kernel de RevelOS. OK
+revelOS	900001000000000298	Restoring Engrams. OK	Restaurando engramas. OK
+revelOS	900001000000000299	Mounting Filesystems. OK	Montando sistemas de archivos. OK
+revelOS	900001000000000300	Unpacking System Files. OK	Desempaquetando archivos del sistema. OK
+revelOS	900001000000000301	Starting Device Drivers.	Iniciando controladores de dispositivos.
+revelOS	900001000000000302	Iskra Nerve Adapter (NA-3).	Adaptador nervioso Iskra (NA-3).
+revelOS	900001000000000303	Iskra Life Support (LS-16).	Soporte vital Iskra (LS-16).
+revelOS	900001000000000304	CPU Neural Translation Layer (NTL-7).	Capa de traducción neuronal de la CPU (NTL-7).
+revelOS	900001000000000305	ONAH Physical Input Extension (PIE-101).	Extensión de entrada física ONAH (PIE-101).
+revelOS	900001000000000306	FAIL	FALLO
+revelOS	900001000000000307	OK (RECOVERED)	OK (RECUPERADO)
+revelOS	900001000000000308	Cognitive Access System (CAS-2) - NET PLEXUS CONNECTION FAILED	Sistema de acceso cognitivo (CAS-2) - FALLÓ LA CONEXIÓN AL PLEXO DE LA NET
+revelOS	900001000000000309	NET Adapter. Revelo Synapse-Link Modem (SLM-56K) - NET PLEXUS CONNECTION FAILED	Adaptador NET. Módem Revelo Synapse-Link (SLM-56K) - FALLÓ LA CONEXIÓN AL PLEXO DE LA NET
+revelOS	900001000000000310	DATE_OVERFLOW Days since last service. WARNING: Hardware degraded.	DATE_OVERFLOW días desde el último servicio. ADVERTENCIA: hardware degradado.
+revelOS	900001000000000311	Why are you here?	¿Por qué estás aquí?
+revelOS	900001000000000312	RevelOS v{0} Startup Sequence	Secuencia de inicio de RevelOS v{0}
+revelOS	900001000000000313	Decompressing Application Files	Descomprimiendo archivos de aplicación
+revelOS	900001000000000314	Waking up	Despertando
+revelOS	900001000000000315	Decrypting User Engrams	Descifrando engramas de usuario
+revelOS	900001000000000316	Checking for Updates. Failed	Buscando actualizaciones. Fallido
+revelOS	900001000000000317	NET Plexus connection failed - some services may not be available	Falló la conexión al plexo de la NET - algunos servicios podrían no estar disponibles
+revelOS	900001000000000318	Logging you in	Iniciando su sesión
+revelOS	900001000000000319	Keeping calm. OK	Manteniendo la calma. OK
+revelOS	900001000000000320	Welcome to RevelOS - The Future of Computing!	Bienvenido a RevelOS: ¡el futuro de la computación!
+revelOS	900001000000000321	- enabled	- activado
+revelOS	900001000000000322	- disabled	- desactivado
+revelOS	900001000000000323	[Open door manager]	[Abrir administrador de puertas]
+revelOS	900001000000000324	ERROR: invalid selection	ERROR: selección no válida
+revelOS	900001000000000325	Error in fetching user	Error al obtener el usuario
+revelOS	900001000000000326	Error in fetching department logs	Error al obtener los registros del departamento
+revelOS	900001000000000327	CORTEX TELEMETRY	TELEMETRÍA DEL CÓRTEX
+revelOS	900001000000000328	EDEN STATUS	ESTADO DE EDEN
+revelOS	900001000000000329	PAGE {0}/{1}	PÁGINA {0}/{1}
+revelOS	900001000000000330	PAGE {0}/{1}	PÁGINA {0}/{1}
+revelOS	900001000000000331	AFFECTIVE TELEMETRY ACTIVE	TELEMETRÍA AFECTIVA ACTIVA
+revelOS	900001000000000332	AFFECTIVE BANDWIDTH COMPRESSED	ANCHO DE BANDA AFECTIVO COMPRIMIDO
+revelOS	900001000000000333	COGNITIVE MASS CYCLE HALTED	CICLO DE MASA COGNITIVA DETENIDO
+revelOS	900001000000000334	STRUCTURE INTACT	ESTRUCTURA INTACTA
+revelOS	900001000000000335	COMPUTATION COMPRESSED	CÓMPUTO COMPRIMIDO
+revelOS	900001000000000336	INTAKE	INGRESO
+revelOS	900001000000000337	EXTRACT	EXTRAER
+revelOS	900001000000000338	CU YIELD	REND. CU
+revelOS	900001000000000339	AMPL	AMPL
+revelOS	900001000000000340	HALT	ALTO
+revelOS	900001000000000341	LIVE	VIVO
+revelOS	900001000000000342	ON	SÍ
+revelOS	900001000000000343	OFF	NO
+revelOS	900001000000000344	NPU. MikroBiology Neural Processor (MNP-1.2). OK	NPU. MikroBiology Neural Processor (MNP-1.2). OK
+revelOS	900001000000000348	You have arrived at your destination.	Ha llegado a su destino.
+revelOS	900001000000000349	We hope you had a pleasant journey.	Esperamos que haya tenido un viaje agradable.
+revelOS	900001000000000350	Current Layer: {0}	Capa actual: {0}
+revelOS	900001000000000351	[learn about revelo]	[conozca revelo]
+revelOS	900001000000000352	learn about revelo	conozca revelo
+revelOS	900001000000000353	[who?]	[¿quién?]
+revelOS	900001000000000354	[what?]	[¿qué?]
+revelOS	900001000000000355	[why?]	[¿por qué?]
+revelOS	900001000000000356	[how...]	[cómo...]
+revelOS	900001000000000357	who	quién
+revelOS	900001000000000358	revelo is one of the youngest companies operating in the structure, especially at such scales. with the creation of the revelo operating system (revelos) and its cognitive access system in 1693, and its subsequent application throughout the structure by the administration, revelo quickly rose to a status equal to that of long established companies such as genomica industries.\n\nbut revelos was just a stepping stone. the real breakthrough came with the reveal of project eden and the post-humanity programme.	revelo es una de las compañías más jóvenes que operan en la estructura, sobre todo a semejante escala. con la creación del sistema operativo de revelo (revelos) y su sistema de acceso cognitivo en 1693, y su posterior implantación en toda la estructura por parte de la administración, revelo alcanzó rápidamente un estatus equiparable al de compañías consolidadas como genomica industries.\n\npero revelos fue apenas un primer paso. el verdadero avance llegó con la presentación del proyecto eden y del programa de posthumanidad.
+revelOS	900001000000000359	what	qué
+revelOS	900001000000000360	revelo is divided into the following departments, each with their own products and specialties.	revelo se divide en los siguientes departamentos, cada uno con sus propios productos y especialidades.
+revelOS	900001000000000361	[revelo robotics]	[revelo robotics]
+revelOS	900001000000000362	revelo robotics	revelo robotics
+revelOS	900001000000000363	revelo robotics is responsible for developing various automated drones such as bio-shells, bees or ants. these are integral parts of our vision for the future. once all the humans have left for eden, these drones will keep what remains of reality operational and facilitate net systems, but already now they show great promise in automating many aspects of the structure.	revelo robotics se encarga de desarrollar diversos drones automatizados, como bioshells, abejas u hormigas. son parte integral de nuestra visión del futuro. una vez que todos los humanos se hayan marchado a eden, estos drones mantendrán en funcionamiento lo que quede de la realidad y facilitarán los sistemas de la net, pero ya hoy resultan muy prometedores para automatizar muchos aspectos de la estructura.
+revelOS	900001000000000364	[revelo biocomputing]	[revelo biocomputing]
+revelOS	900001000000000365	revelo biocomputing	revelo biocomputing
+revelOS	900001000000000366	revelo biocomputing is responsible both for the development of ros and for various neural processing chips, interfaces with the net and everything in between. every mind that connects to the net does so through hardware born in our labs.	revelo biocomputing se encarga tanto del desarrollo de ros como de diversos chips de procesamiento neuronal, interfaces con la net y todo lo que hay en medio. cada mente que se conecta a la net lo hace mediante hardware nacido en nuestros laboratorios.
+revelOS	900001000000000367	[revelo oneiroi]	[revelo oneiroi]
+revelOS	900001000000000368	revelo oneiroi	revelo oneiroi
+revelOS	900001000000000369	revelo oneiroi is the biggest and most important department of revelo. it is responsible for the development of eden and all its adjacent technologies. one such technology is cryo-sleep, an experimental precursor to the eden programme. today it is used all across the layer as a way to effectively freeze time for people.	revelo oneiroi es el departamento más grande e importante de revelo. se encarga del desarrollo de eden y de todas sus tecnologías afines. una de ellas es el criosueño, un precursor experimental del programa eden. hoy se utiliza en toda la capa como una forma eficaz de congelar el tiempo para las personas.
+revelOS	900001000000000370	why	por qué
+revelOS	900001000000000371	because we are saving humanity. we believe that death is an engineering problem... and we created a solution. we are merely doing our duty in providing the best solution to as many people as possible.	porque estamos salvando a la humanidad. creemos que la muerte es un problema de ingeniería... y creamos una solución. simplemente cumplimos con nuestro deber de brindar la mejor solución a la mayor cantidad de personas posible.
+revelOS	900001000000000372	how...	cómo...
+revelOS	900001000000000373	... do i apply?\n\ncontact your local revelo branch with your cv and a short description of your dreams. be honest.	... ¿me postulo?\n\ncontacte con su sucursal local de revelo y adjunte su currículum y una breve descripción de sus sueños. sea honesto.
+revelOS	900001000000000374	navigate the menu using {1} or {2}.	navegue por el menú usando {1} o {2}.
+revelOS	900001000000000375	press {0} to launch an application.	presione {0} para ejecutar una aplicación.
+revelOS	900001000000000376	use the Keyboard to type into the input field.	use el teclado para escribir en el campo de entrada.
+revelOS	900001000000000377	Please type '1234' and then press {0}.	Por favor, escriba '1234' y luego presione {0}.
+revelOS	900001000000000378	cancel Input by pressing {0}	cancele la entrada presionando {0}
+revelOS	900001000000000379	press {0} to reboot the system with a demo user	presione {0} para reiniciar el sistema con un usuario de prueba
+Subtitle	217699316690575360	Congratulations! You have mastered the concept of CAUSALITY and OBJECT PERMANENCE.	¡Felicidades! Ha dominado los conceptos de CAUSALIDAD y PERMANENCIA DEL OBJETO.
+Subtitle	217699316724129792	Please proceed to the next Testing Chamber.	Por favor, diríjase a la siguiente Cámara de Pruebas.
+Subtitle	217699316728324096	Good morning. You have been in an induced state of CrYo-Sleep for an extended duration.	Buenos días. Ha permanecido en un estado inducido de CrIoSueño durante un período prolongado.
+Subtitle	217699316728324097	Please take a moment to gather your thoughts.	Por favor, tómese un momento para ordenar sus pensamientos.
+Subtitle	217699316728324098	Your scheduled thought-gathering period has concluded.	Su período programado para ordenar sus pensamientos ha concluido.
+Subtitle	217699316728324099	Please report any memories you were unable to recall, in order of importance. Thank you.	Por favor, informe de todo recuerdo que no haya podido recuperar, en orden de importancia. Gracias.
+Subtitle	217699316728324100	A future Revelo Robotics Psychological Associate will review your submission.	Un futuro Asociado Psicológico de Revelo Robotics revisará su informe.
+Subtitle	217699316728324101	Please Remember that you have enrolled in the Revelo Robotics Testing Programme.	Por favor, recuerde que se ha inscrito en el Programa de Pruebas de Revelo Robotics.
+Subtitle	217699316728324102	Please Remember that for the duration of this Programme,	Por favor, recuerde que, mientras dure este Programa,
+Subtitle	217699316728324103	your administrative citizenship has been temporarily revoked.	su ciudadanía administrativa ha sido revocada temporalmente.
+Subtitle	217699316728324104	Please Remember that you are now classified as a Test Subject under Revelo Corporate law.	Por favor, recuerde que ahora se le clasifica como Sujeto de Pruebas bajo la ley corporativa de Revelo.
+Subtitle	217699316728324105	At this point in time, the Structure itself may be experiencing emergency conditions	En este momento, la propia Estructura podría estar atravesando una situación de emergencia
+Subtitle	217699316728324106	of potentially apocalyptic proportions. As such, providing a dedicated testing supervisor will be impossible.	de proporciones potencialmente apocalípticas. Por ello, será imposible asignarle un supervisor de pruebas.
+Subtitle	217699316728324107	These automated messages will guide you through the coming testing process.	Estos mensajes automáticos le guiarán durante el proceso de pruebas que está por comenzar.
+Subtitle	217699316728324121	Hello again.	Hola de nuevo.
+Subtitle	217699316728324122	Performance self-reporting after every Revelo Robotics Testing Course is mandatory,	El autoinforme de desempeño después de cada Circuito de Pruebas de Revelo Robotics es obligatorio,
+Subtitle	217699316728324123	and increasingly important in an emergency like this.	y cobra aún más importancia en una emergencia como esta.
+Subtitle	217699316728324124	Please Remember to always fill this out truthfully.	Por favor, recuerde completarlo siempre con la verdad.
+Subtitle	217699316728324125	Dishonesty in self reporting is not merely a violation of Revelo Robotics Truthfulness Policy,	La deshonestidad en el autoinforme no es solo una violación de la Política de Veracidad de Revelo Robotics,
+Subtitle	217699316728324126	but a disservice to yourself, whom you are also lying to.	sino también un perjuicio para usted, a quien también le está mintiendo.
+Subtitle	217699316728324127	A Guidance Programme will be displayed on the computing device presented to you,	Se mostrará un Programa de Orientación en el dispositivo informático que tiene ante usted,
+Subtitle	217699316728324128	so that you can familiarise yourself with the equipment used in the reporting process.	para que pueda familiarizarse con el equipo utilizado en el proceso de informe.
+Subtitle	217699316728324134	The Revelo Robotics Psychological Committee understands that, due to your circumstances,	El Comité Psicológico de Revelo Robotics comprende que, dadas sus circunstancias,
+Subtitle	217699316728324135	you may be experiencing some degree of emotional discomfort.	podría estar experimentando cierto grado de malestar emocional.
+Subtitle	217699316728324136	In case you still have the mental capacity to contemplate the nature of your existence	En caso de que aún conserve la capacidad mental para contemplar la naturaleza de su existencia
+Subtitle	217699316728324137	and your imminent demise, remember: You are not the first, and definitely not the last to fail!	y su inminente deceso, recuerde: ¡no es la primera persona en fracasar, y desde luego no será la última!
+Subtitle	217699316728324138	We ask you not to panic, not to damage any Revelo Robotics Equipment and wait out the end quietly.	Le pedimos que no entre en pánico, que no dañe ningún equipo de Revelo Robotics y que espere el final en silencio.
+Subtitle	217699316728324145	Revelo Robotics Test Subject Surveillance Technology has revealed a high possibility	La Tecnología de Vigilancia de Sujetos de Pruebas de Revelo Robotics ha revelado una alta posibilidad
+Subtitle	217699316728324146	of your prolonged presence in this chamber.	de que su presencia en esta cámara se haya prolongado.
+Subtitle	217699316728324147	With extremely lengthy CrYo-Sleep, there is a high probability of memory loss,	Tras un CrIoSueño extremadamente largo, existe una alta probabilidad de pérdida de memoria,
+Subtitle	217699316728324148	judgement impairment or even permanent brain damage.	deterioro del juicio o incluso daño cerebral permanente.
+Subtitle	217699316728324149	In such cases, completing the guidance programme and the following tests might be impossible.	En tales casos, completar el programa de orientación y las pruebas siguientes podría resultar imposible.
+Subtitle	217699316732518400	You have reached Testing Chamber 03.	Ha llegado a la Cámara de Pruebas 03.
+Subtitle	217699316732518401	While humanity itself may be facing catastrophe, remember: Science and Testing must continue.	Aunque la propia humanidad pueda estar enfrentando una catástrofe, recuerde: la Ciencia y las Pruebas deben continuar.
+Subtitle	217699316732518403	In case you have confirmed that catastrophe has indeed struck humanity,	En caso de que haya confirmado que la catástrofe efectivamente ha azotado a la humanidad,
+Subtitle	217699316732518404	please proceed with the testing programme anyway.	por favor, continúe con el programa de pruebas de todos modos.
+Subtitle	217699316732518405	Your contract with Revelo Robotics has not changed, even with the collapse of all authority.	Su contrato con Revelo Robotics no ha cambiado, ni siquiera ante el colapso de toda autoridad.
+Subtitle	217699316732518408	If you are currently living in a future where the aforementioned catastrophe has struck humanity,	Si actualmente vive en un futuro en el que la mencionada catástrofe ha azotado a la humanidad,
+Subtitle	217699316732518409	parts of the Revelo Robotics Administered Testing Layer, including Testing Chambers,	partes de la Capa de Pruebas Administrada por Revelo Robotics, incluidas las Cámaras de Pruebas,
+Subtitle	217699316732518410	may have been occupied by unknown third parties.	podrían haber sido ocupadas por terceros desconocidos.
+Subtitle	217699316732518411	In such situations, we ask you to remember the Revelo Robotics Truthfulness Policy,	En tales situaciones, le pedimos que recuerde la Política de Veracidad de Revelo Robotics,
+Subtitle	217699316732518412	which also asks you to have the civil courage to reprimand the intruders with physical force.	que también le exige tener el coraje cívico de reprender a los intrusos mediante la fuerza física.
+Subtitle	217699316732518417	If you believe the unknown third party to be a product of reality itself falling apart,	Si cree que ese tercero desconocido es producto de la realidad misma cayéndose a pedazos,
+Subtitle	217699316732518418	perhaps a traveller from the Surreal, or an indescribable entity or phenomenon,	quizás un viajero de lo Surreal, o una entidad o fenómeno indescriptible,
+Subtitle	217699316732518419	please proceed with your ears plugged, eyes closed, and begin reciting any prayer you are familiar with.	por favor, avance con los oídos tapados y los ojos cerrados, y comience a recitar cualquier oración que conozca.
+Subtitle	217699316732518423	Welcome to the final Testing Track.	Le damos la bienvenida al Circuito de Pruebas final.
+Subtitle	217699316732518424	Here you will be presented with the newly developed Revelo Aerial Transit System.	Aquí se le presentará el recién desarrollado Sistema de Tránsito Aéreo de Revelo.
+Subtitle	217699316732518425	The following tests will involve forces of up to 7g.	Las siguientes pruebas implicarán fuerzas de hasta 7g.
+Subtitle	217699316732518426	If your body is not able to withstand these forces, please note that your testing will be concluded shortly.	Si su cuerpo no es capaz de soportar estas fuerzas, tenga en cuenta que sus pruebas concluirán en breve.
+Subtitle	217699316732518429	We remind you that lingering, idling or otherwise sitting around and doing nothing is not part of this test.	Le recordamos que demorarse, holgazanear o quedarse sin hacer nada no forma parte de esta prueba.
+Subtitle	217699316732518430	Please continue testing immediately.	Por favor, continúe con las pruebas de inmediato.
+Subtitle	217699316732518432	Congratulations! Your body has not disintegrated at the exposure to such forces.	¡Felicidades! Su cuerpo no se ha desintegrado al exponerse a tales fuerzas.
+Subtitle	217699316732518433	Your mind, however, remains untested.	Su mente, sin embargo, aún no ha sido puesta a prueba.
+Subtitle	217699316732518434	Please approach the Revelo Robotics Testing Cube Dispenser,	Por favor, acérquese al Dispensador de Cubos de Pruebas de Revelo Robotics,
+Subtitle	217699316732518435	which will provide you with a Revelo Robotics Testing Cube.	que le proporcionará un Cubo de Pruebas de Revelo Robotics.
+Subtitle	217699316732518436	Both are vital apparatuses in the evaluation of Test Subject cognitive abilities.	Ambos son aparatos vitales para evaluar las capacidades cognitivas de los Sujetos de Pruebas.
+Subtitle	217699316732518439	Combined with the Revelo Robotics Testing Cube, and the Revelo Robotics Testing Button,	Combinado con el Cubo de Pruebas de Revelo Robotics y el Botón de Pruebas de Revelo Robotics,
+Subtitle	217699316732518440	the Revelo Robotics Force Field poses a significant obstacle to your journey.	el Campo de Fuerza de Revelo Robotics supone un obstáculo considerable en su recorrido.
+Subtitle	217699316732518441	If you do NOT experience trouble solving the following Test, we congratulate you.	Si NO tiene dificultades para resolver la siguiente Prueba, le felicitamos.
+Subtitle	217699316732518442	You most likely do not have permanent brain damage.	Lo más probable es que no tenga daño cerebral permanente.
+Subtitle	217699316740907010	Due to the Revelo Robotics Psychological Committee's depression mitigation programme,	Debido al programa de mitigación de la depresión del Comité Psicológico de Revelo Robotics,
+Subtitle	217699316740907011	we are obliged to motivate you with the following fact:	estamos obligados a motivarle con el siguiente dato:
+Subtitle	217699316740907012	Aside from your invaluable contributions to science, your compensation for these tests remains very real:	Además de sus invaluables contribuciones a la ciencia, su compensación por estas pruebas sigue siendo muy real:
+Subtitle	217699316740907013	Your very own spot in EDEN. Please note that this offer is provided by Genomica Industries.	su propio lugar en EDEN. Tenga en cuenta que esta oferta es proporcionada por Genomica Industries.
+Subtitle	217699316740907014	Revelo Robotics assumes no responsibility for the accuracy or reliability of any claims made therein.	Revelo Robotics no se responsabiliza de la exactitud ni la fiabilidad de las afirmaciones allí realizadas.
+Subtitle	217699316740907020	The following section involves a timed test.	La siguiente sección incluye una prueba cronometrada.
+Subtitle	217699316740907021	Prepare to run as soon as the Revelo Robotics Testing Cube	Prepárese para correr en cuanto el Cubo de Pruebas de Revelo Robotics
+Subtitle	217699316740907022	hits the Revelo Robotics Testing Button on the wall.	golpee el Botón de Pruebas de Revelo Robotics de la pared.
+Subtitle	217699316740907023	Due to past incidents, Revelo Robotics reminds you that launching YOURSELF at the button	Debido a incidentes previos, Revelo Robotics le recuerda que lanzarse USTED contra el botón
+Subtitle	217699316740907024	will ultimately end in a painful and tragic death.	terminará, en última instancia, en una muerte dolorosa y trágica.
+Subtitle	217699316740907026	You have reached the final section of the final testing track.	Ha llegado a la sección final del último circuito de pruebas.
+Subtitle	217699316740907027	The following timed test will combine all previous testing principles and serves as the crowning achievement	La siguiente prueba cronometrada combinará todos los principios anteriores y constituye el logro supremo
+Subtitle	217699316740907028	of every self respecting Test Subject.	de todo Sujeto de Pruebas que se precie.
+Subtitle	217699316740907029	Once ready, place the Revelo Robotics Testing Cube on the Revelo Aerial Transit System	Cuando esté todo listo, coloque el Cubo de Pruebas de Revelo Robotics en el Sistema de Tránsito Aéreo de Revelo
+Subtitle	217699316740907030	and immediately begin your traversal.	y comience de inmediato su recorrido.
+Subtitle	217699316740907035	Congratulations! You have completed the Revelo Robotics Mobility Testing Course.	¡Felicidades! Ha completado el Circuito de Pruebas de Movilidad de Revelo Robotics.
+Subtitle	217699316740907036	You will now be led to the Interlayer Elevator, which will take you to the final phase of your stay	Ahora se le conducirá al Ascensor Intercapas, que le llevará a la fase final de su estadía
+Subtitle	217699316740907037	with the Revelo Robotics Testing Programme, at the Test Completionist Reception Centre,	en el Programa de Pruebas de Revelo Robotics, en el Centro de Recepción de Finalistas de Pruebas,
+Subtitle	217699316740907038	and subsequently your well earned entrance into EDEN.	y, posteriormente, a su bien merecida entrada en EDEN.
+Subtitle	217699316740907042	Unfortunately, you have failed to cross the barrier in time, and thus have failed the Testing Course.	Lamentablemente, no ha logrado cruzar la barrera a tiempo y, por lo tanto, ha reprobado el Circuito de Pruebas.
+Subtitle	217699316740907043	Failing the Testing Course does not exclude you from basic societal courtesy.	Reprobar el Circuito de Pruebas no le exime de la cortesía social básica.
+Subtitle	217699316740907044	Please take care of your own disposal by dropping into the Test Subject Disposal Zone below,	Por favor, encárguese de su propia eliminación dejándose caer en la Zona de Eliminación de Sujetos de Pruebas,
+Subtitle	217699316740907045	so as to clear the chamber for any future Test Subjects.	a fin de despejar la cámara para futuros Sujetos de Pruebas.
+Subtitle	217699316740907046	We regret to see that you have fallen at the final hurdle of the test. Goodbye.	Lamentamos ver que ha caído en el último obstáculo de la prueba. Adiós.
+Subtitle	217699316740907051	Revelo Robotics reminds you, again, to promptly dispose of yourself.	Revelo Robotics le recuerda, una vez más, que debe eliminarse con prontitud.
+Subtitle	217699316740907052	If you feel the need to go through your own five stages of grief, it is advised that you speed up the process.	Si siente la necesidad de atravesar sus propias cinco etapas del duelo, se le aconseja que acelere el proceso.
+Subtitle	217699316740907053	Remember that testing is on a tight schedule and your prolonged failure at self Annihilation	Recuerde que las pruebas siguen un calendario ajustado y que su prolongado fracaso en autoaniquilarse
+Subtitle	217699316740907054	will only pose an unnecessary inconvenience to others.	solo supondrá una molestia innecesaria para los demás.
+Subtitle	217699316745101312	In times of disobedience, the Revelo Robotics Psychological Committee suggests deployment	En casos de desobediencia, el Comité Psicológico de Revelo Robotics sugiere la aplicación
+Subtitle	217699316745101313	of extreme pain and suffering. Please begin the disposal process yourself immediately,	de dolor y sufrimiento extremos. Por favor, inicie usted mismo el proceso de eliminación de inmediato;
+Subtitle	217699316745101314	otherwise deadly neurotoxin will be deployed in 5... 4... 3... 2... 1...	de lo contrario, se liberará una neurotoxina mortal en 5... 4... 3... 2... 1...
+Subtitle	217699316745101318	Congratulations, Test Subject!	¡Felicidades, Sujeto de Pruebas!
+Subtitle	217699316745101319	In the name of Revelo and the Administration, we thank you for your contribution to science.	En nombre de Revelo y de la Administración, le agradecemos su contribución a la ciencia.
+Subtitle	217699316745101320	The Interlayer Elevator BABEL03 will transport you to the Revelo Robotics Test Completionist Reception Centre	El Ascensor Intercapas BABEL03 le transportará al Centro de Recepción de Finalistas de Pruebas de Revelo Robotics,
+Subtitle	217699316745101321	in Layer 1, where you will be able to review your performance, and irreversibly enter EDEN.	en la Capa 1, donde podrá revisar su desempeño y entrar de forma irreversible en EDEN.
+Subtitle	217699316745101322	Because of external disturbances, interlayer travel times might be slightly extended.	Debido a perturbaciones externas, los tiempos de viaje entre capas podrían prolongarse ligeramente.
+Subtitle	217699316745101323	We apologize for any inconvenience caused. Once again we thank you, and wish you a pleasant journey.	Le pedimos disculpas por las molestias. Una vez más, le damos las gracias y le deseamos un viaje agradable.
+Subtitle	217699316745101329	Core Resolution Process Re-Initiated. Please follow the guidance messages displayed on the device.	Proceso de Resolución del Núcleo reiniciado. Por favor, siga los mensajes de orientación que muestra el dispositivo.
+Subtitle	217699316745101331	ERROR. Please DO NOT follow the messages on your screen.	ERROR. Por favor, NO siga los mensajes de su pantalla.
+Subtitle	217699316745101332	ERROR. Please follow the messages on your screen. Something will happen. Something wonderful.	ERROR. Por favor, siga los mensajes de su pantalla. Algo va a suceder. Algo maravilloso.
+Subtitle	217699316745101334	Take the Wastefuel from the chute on your right hand side.	Tome el Combustible Residual del conducto a su derecha.
+Subtitle	217699316745101335	Carry the Wastefuel to the Fuel Cycle Reactivation Chamber on the other side.	Lleve el Combustible Residual a la Cámara de Reactivación del Ciclo de Combustible, al otro lado.
+Subtitle	217699316745101337	Place the Wastefuel into the Fuel Cycle Reactivation Chamber.	Coloque el Combustible Residual en la Cámara de Reactivación del Ciclo de Combustible.
+Subtitle	217699316749295616	Confirm by flipping the resolution lever.	Confirme accionando la palanca de resolución.
+Subtitle	217699316749295617	Thank you for your cooperation. Welcome back.	Gracias por su cooperación. Bienvenido de nuevo.
+Subtitle	217699316749295619	Flip. The. Lever.	Accione. La. Palanca.
+Subtitle	217699316749295620	Revelo Robotics sensors placed in all testing equipment	Los sensores de Revelo Robotics instalados en todos los equipos de pruebas
+Subtitle	217699316749295621	suggest your current performance to be exceptionally subpar.	sugieren que su desempeño actual es excepcionalmente deficiente.
+Subtitle	217699316749295622	Do not worry. To support you, the Revelo Robotics Cultural Committee will provide you	No se preocupe. Para apoyarle, el Comité Cultural de Revelo Robotics le ofrecerá
+Subtitle	217699316749295623	with 15 seconds of relaxing ambiance in 3... 2... 1...	15 segundos de ambientación relajante en 3... 2... 1...
+Subtitle	217699316749295626	If you ever feel discouraged, sad or otherwise depressed, please remember that such feelings	Si alguna vez siente desánimo, tristeza o cualquier otra forma de depresión, recuerde que tales sentimientos
+Subtitle	217699316749295627	are part of the test and nothing extraordinary.	son parte de la prueba y no tienen nada de extraordinario.
+Subtitle	217699316749295628	In case your feelings are in fact extraordinary, contact a Revelo Robotics Psychological Committee member	En caso de que sus sentimientos sí sean extraordinarios, contacte con un miembro del Comité Psicológico
+Subtitle	217699316749295629	immediately to prevent further muddying of collected testing data.	de Revelo Robotics de inmediato, para evitar que se sigan contaminando los datos de prueba recopilados.
+Subtitle	217699316749295633	Due to current circumstances, we are experiencing a staff shortage.	Debido a las circunstancias actuales, sufrimos una escasez de personal.
+Subtitle	217699316749295634	As a result, we are unable to regularly maintain the testing facility, including its testing equipment.	En consecuencia, no podemos dar mantenimiento regular a las instalaciones de pruebas, incluidos sus equipos.
+Subtitle	217699316749295635	To ensure your own safety, Revelo Robotics reminds you to avoid causing any damage to the testing equipment.	Por su propia seguridad, Revelo Robotics le recuerda que evite causar daños a los equipos de pruebas.
+Subtitle	217699316749295639	Revelo Robotics reminds you that any damage to the testing equipment is costly,	Revelo Robotics le recuerda que cualquier daño a los equipos de pruebas es costoso,
+Subtitle	217699316749295640	all the more so given the current indefinite service unavailability.	más aún dada la actual indisponibilidad indefinida del servicio.
+Subtitle	217699316749295641	Please avoid causing any damage to the testing equipment.	Por favor, evite causar daños a los equipos de pruebas.
+Subtitle	217699316749295644	Revelo Robotics notifies you that any further damage to the testing equipment	Revelo Robotics le notifica que cualquier daño adicional a los equipos de pruebas
+Subtitle	217699316749295645	will affect your performance during these tests. Please avoid further damage to the testing equipment.	afectará su desempeño durante estas pruebas. Por favor, evite causar más daños a los equipos de pruebas.
+Subtitle	217699316749295648	Destruction of Revelo Robotics Test Subject Surveillance Technology	La destrucción de la Tecnología de Vigilancia de Sujetos de Pruebas de Revelo Robotics
+Subtitle	217699316749295649	only means that your honesty will be ever more valuable during self reporting.	solo significa que su honestidad será todavía más valiosa durante el autoinforme.
+Subtitle	217699316749295650	Again, it is advised that you not lie, as that would be against notions of human morality,	Nuevamente, se le aconseja no mentir, ya que iría en contra de las nociones de la moral humana
+Subtitle	217699316749295651	and our Truthfulness Policy. Please avoid further damage to the testing equipment.	y de nuestra Política de Veracidad. Por favor, evite causar más daños a los equipos de pruebas.
+Subtitle	217699316749295656	Revelo Robotics informs you that all damage to the testing equipment will be billed to your personal account.	Revelo Robotics le informa que todo daño a los equipos de pruebas se cargará a su cuenta personal.
+Subtitle	217699316749295657	In case of your untimely demise during these tests, we will transfer these liabilities to your loved ones.	En caso de su muerte prematura durante estas pruebas, transferiremos estas deudas a sus seres queridos.
+Subtitle	217699316749295658	Or your loved ones' loved ones, and so on and so forth.	O a los seres queridos de sus seres queridos, y así sucesivamente.
+Subtitle	217699316749295659	If your loved ones, or your loved ones' loved ones, and so on and so forth, have all died, well, lucky you.	Si sus seres queridos, o los seres queridos de sus seres queridos, y así sucesivamente, han muerto todos, bueno, qué suerte la suya.
+Subtitle	217699316749295660	Still, please refrain from destroying any testing equipment.	Aun así, por favor, absténgase de destruir los equipos de pruebas.
+Subtitle	217719831027245056	The door will open, and you will start testing in 3... 2... 1...	La puerta se abrirá y usted comenzará las pruebas en 3... 2... 1...
+UserLogs	900001000000000001	PRESS SPACE / ENTER TO OPEN. This is the logging system most RevelOS devices are equipped with. If a log or application stretches across multiple pages, you can switch between them using the arrow keys or A and D.	PRESIONE ESPACIO / ENTER PARA ABRIR. Este es el sistema de registros con el que cuenta la mayoría de los dispositivos RevelOS. Si un registro o una aplicación ocupa varias páginas, puede cambiar entre ellas con las flechas o con A y D.
+UserLogs	900001000000000002	All your activities on RevelOS enabled devices must be conducted in accordance with the Truthfulness Policy.\n\nLying to Revelo Robotics is a violation. Lying to yourself is worse, and also technically still a violation.\n\nYour self-evaluation will directly affect your final testing score. You may suspect this incentivizes dishonesty. Do not worry.\n\nJust continue testing. Because Testing is the future, and the future starts with you!	Todas sus actividades en dispositivos con RevelOS deben realizarse de acuerdo con la Política de Veracidad.\n\nMentirle a Revelo Robotics es una violación. Mentirse a sí mismo es peor y, técnicamente, también es una violación.\n\nSu autoevaluación afectará directamente su puntuación final de pruebas. Quizás sospeche que esto incentiva la deshonestidad. No se preocupe.\n\nSolo continúe con las pruebas. ¡Porque las Pruebas son el futuro, y el futuro comienza con usted!
+Ingame	25132722204672	Move with [W A S D] and look around with the mouse	Muévete con [W A S D] y mira alrededor con el mouse
+Ingame	25167849500672	Jump with <[]>	Salta con <[]>
+Ingame	25203920515072	Interact with <[]>	Interactúa con <[]>
+Ingame	25725540937728	Pick up and drop objects with <[]>	Agarra y suelta objetos con <[]>
+Ingame	344537104560128	continue	continuar
+Ingame	344992140406784	retry	reintentar
+Ingame	345024168112128	quit to menu	salir al menú
+Ingame	9719191837519872	Throw picked-up objects with <[]>	Lanza objetos agarrados con <[]>
+Ingame	9720114349518848	Zoom with <[]>	Haz zoom con <[]>
+Ingame	9734995765276672	Stop interacting with <[]>	Detén la interacción con <[]>
+Ingame	25056534823874560	User: {0}	Usuario: {0}
+Ingame	25056565379379200	Role: {0}	Rol: {0}
+Ingame	30457566835945472	Vault with <[]>	Salta obstáculos con <[]>
+Ingame	30462302851084288	signal lost	señal perdida
+Ingame	39877175267733504	Walk slowly with <[]>	Camina despacio con <[]>
+Ingame	80117489391546368	Rotate picked-up objects with <[]>	Gira los objetos agarrados con <[]>
+Ingame	80144990859866112	Quickly retry with <[]>	Reintenta rápidamente con <[]>
+Ingame	82900685183168512	location	ubicación
+Ingame	82970993877495808	settings	configuración
+MainMenu	340286278119424	Settings	Configuración
+MainMenu	5613152808960	Play	Jugar
+MainMenu	340305043435520	Credits	Créditos
+MainMenu	340320285536256	Quit	Salir
+MainMenu	340893143576576	Resume	Continuar
+MainMenu	123839283671511040	Achievements	Logros
+MainMenu	132278986804473856	New game	Nuevo Juego
+MainMenu	132279043607932928	Level Selector	Selección de Nivel
+MainMenu	132279774549291008	Back	Atrás
+MainMenu	132280393389486080	full	completo
+MainMenu	139380419068604416	graphics	Gráficos
+MainMenu	139380520835002368	dialog volume	Volumen de diálogos
+MainMenu	139380506704392192	music volume	Volumen de música
+MainMenu	139380481773449216	main volume	Volumen principal
+MainMenu	139382182018461696	High	Alto
+MainMenu	139382198334304256	Medium	Medio
+MainMenu	139382219146440704	Low	Bajo
+MainMenu	139382231398002688	Very Low	Muy bajo
+MainMenu	139386862370992128	language	Idioma
+MainMenu	139388112634294272	german	Alemán
+MainMenu	139388102144339968	english	Inglés
+MainMenu	139402331253551104	Currently playing:	Reproduciendo:
+MainMenu	139404005250609152	role: player	rol: jugador
+MainMenu	139406356778758144	created/developed by: stefaaan06	Desarrollado por: stefaaan06
+MainMenu	139406398705020928	music: stefaaan06	Música: stefaaan06
+MainMenu	139406823814508544	models / textures: unity assets store, ambientcg, stefaaan06	Modelos y texturas: Unity Asset Store, ambientcg, stefaaan06
+MainMenu	139406886833926144	sfx: zapsplat, soundly	Efectos de sonido: zapsplat, soundly
+MainMenu	139408164913852416	models + textures	Modelos y texturas
+MainMenu	139408634935947264	return	regresar
+MainMenu	139408836371591168	stats menu	menú de estadísticas
+MainMenu	139411260847075328	level select	seleccionar nivel
+MainMenu	139411410793443328	Chapter 1: lost.	Capítulo 1: perdido.
+MainMenu	139411966018629632	level 1: EXODUS	Nivel 1: EXODUS
+MainMenu	143716527659200512	advanced settings	Configuración Avanzada
+MainMenu	148165056981020672	A Dream.	Un sueño.
+MainMenu	148165109833445376	Exodus.	Exodus.
+MainMenu	148165185045704704	Descent.	Descenso.
+MainMenu	148165234853064704	Layer 6554.	Capa 6554.
+MainMenu	148165281107849216	Revelo Robotics Truthfulness Policy.	Política de Veracidad de Revelo Robotics.
+MainMenu	148165361349079040	Air Filtration System.	Sistema de Filtración de Aire.
+MainMenu	148165416441262080	Aina.	Aina.
+MainMenu	148165456907907072	Abstractions.	Abstracciones.
+MainMenu	148165545525161984	Containers.	Contenedores.
+MainMenu	152552564347023360	enable timer	Activar cronómetro
+MainMenu	153261132108967936	Level 1	Nivel 1
+MainMenu	153657413075644416	User: {0}	Usuario: {0}
+MainMenu	153657399637094400	Role: {0}	Rol: {0}
+MainMenu	167374969280049152	loading...	Cargando...
+MainMenu	200018421301817344	level 2: REALITY DECAY	Nivel 2: REALITY DECAY
+MainMenu	200019097809498112	Reality Decay.	Reality Decay.
+MainMenu	200019226331361280	Iskat.	Iskat.
+MainMenu	200019211743571968	The Canyon.	El Cañón.
+MainMenu	200019195012493312	Sewage.	Aguas residuales.
+MainMenu	200019182920314880	Third Party.	Terceros.
+MainMenu	200019170471620608	Catastrophe.	Catástrofe.
+MainMenu	200019158991810560	Expedition.	Expedición.
+MainMenu	200019142650802176	Communication Arrays.	Complejos de Comunicaciones.
+MainMenu	200019122803355648	The Northern Rift.	La Grieta del Norte.
+MainMenu	202044563990949888	REALITY DECAY.	REALITY DECAY.
+MainMenu	202044582030651392	EXODUS.	EXODUS.
+MainMenu	202046096019206144	Level 2	Nivel 2
+MainMenu	209033488986976256	adjust the brightness slider until \nthe person on the sign is barely visible	ajusta el deslizador de brillo hasta que \nla persona de la señal sea apenas visible
+MainMenu	211575464496115712	camera shake	sacudida de cámara
+MainMenu	211576337196560384	Subtitles	Subtítulos
+MainMenu	211576814084730880	enable ui	Activar Interfaz
+MainMenu	211577038102507520	motion blur	desenfoque de movimiento
+MainMenu	211577639901245440	RESOLUTION	resolución
+MainMenu	211577824115077120	Brightness	brillo
+MainMenu	211577927546613760	Sensitivity	sensibilidad
+MainMenu	211620919242305536	display	pantalla
+MainMenu	211622234974498816	input	controles
+MainMenu	211835551064174592	cinematic cam	cámara cinematográfica
+MainMenu	211835859077083136	invert Y axis	invertir eje Y
+MainMenu	211841692825464832	FOV	campo de visión
+MainMenu	211906034187022336	enable tutorial	activar tutorial
+MainMenu	211906718055706624	wallrun head tilt	inclinación al correr por paredes
+MainMenu	211907302305476608	Max fps	Límite de FPS
+MainMenu	211914494874136576	vsync	Sincronización vertical
+MainMenu	211914702211166208	fullscreen	Pantalla completa
+MainMenu	214867230783614976	This game contains flashing lights.	Este juego contiene luces parpadeantes.
+MainMenu	214867406659170304	warning!	¡advertencia!
+MainMenu	214872507977216000	Move	Moverse
+MainMenu	214872678123352064	Look	Mirar
+MainMenu	214872929961947136	Move Forward	Avanzar
+MainMenu	214873020454055936	Move Left	Moverse a la Izquierda
+MainMenu	214873108068872192	Move Backward	Retroceder
+MainMenu	214873127090040832	Move Right	Moverse a la Derecha
+MainMenu	214873340152295424	Jump	Saltar
+MainMenu	214873388307099648	Crouch	Agacharse
+MainMenu	214873446494679040	Pickup	Agarrar
+MainMenu	214873480774725632	Rotate	Rotar
+MainMenu	214873494393630720	Throw	Lanzar
+MainMenu	214873563335405568	Interact	Interactuar
+MainMenu	214873604187926528	Quick Restart	Reinicio Rápido
+MainMenu	214873702150090752	Slow Walk	Caminar despacio
+MainMenu	349642110000000000	Revelo Aerial Transit System.	Sistema de Tránsito Aéreo de Revelo.
+MainMenu	349642120000000000	Somebody's Dream.	El sueño de alguien.
+MainMenu	349642130000000000	Promise of a Garden.	Promesa de un jardín.
+MainMenu	349642140000000000	Crowning Achievement.	Logro supremo.
+MainMenu	349642150000000000	Babel03.	Babel03.
+MainMenu	349642160000000000	Katabasis.	Catábasis.
+MainMenu	349642170000000000	Genomica Industries.	Genomica Industries.
+MainMenu	349642180000000000	Red Union.	Unión Roja.
+MainMenu	349642190000000000	War and Peace.	Guerra y paz.
+MainMenu	349642200000000000	S.L.U.D.G.E.	S.L.U.D.G.E.
+MainMenu	349642210000000000	New Genomica.	Nueva Genomica.
+MainMenu	349642220000000000	R.S.D.	R.S.D.
+MainMenu	349642230000000000	Transfiguration.	Transfiguración.
+MainMenu	349642240000000000	Encephalopathy.	Encephalopathy.
+MainMenu	349642250000000000	C.A.T.A.P.U.L.T.	C.A.T.A.P.U.L.T.
+MainMenu	349642260000000000	Come a Little Closer.	Acércate un poco más.
+MainMenu	349642270000000000	Waste Processing.	Procesamiento de residuos.
+MainMenu	349642280000000000	Land of Nod.	Tierra de Nod.
+MainMenu	349642290000000000	Surreality.	Surrealidad.
+MainMenu	349642300000000000	Gates of Dis.	Las puertas de Dite.
+MainMenu	349642310000000000	Beyond Good and Evil.	Más allá del bien y del mal.
+MainMenu	349642320000000000	A Place of Honor.	Un lugar de honor.
+MainMenu	349642330000000000	Serpent.	Serpiente.
+MainMenu	349642340000000000	Eden.	Eden.
+MainMenu	349642350000000000	A Million for One.	Un millón por uno.
+MainMenu	349642360000000000	Just a Little Closer.	Solo un poco más cerca.
+MainMenu	349642370000000000	Genesis.	Genesis.
+revelOS	21638066176	username:	usuario:
+revelOS	139753861120	password:	contraseña:
+revelOS	356905486299136	[menu]	[menu]
+revelOS	363952294506496	[logs]	[registros]
+revelOS	388817231720448	[personal logs]	[registros personales]
+revelOS	652153630404608	[back]	[volver]
+revelOS	2570911747846144	[Door Control]	[Control de puerta]
+revelOS	2573079343181824	please input the security code to continue	por favor, introduzca el código de seguridad para continuar
+revelOS	5445291863617536	[force field]	[campo de fuerza]
+revelOS	5469149735858176	Launching application...	Ejecutando aplicación...
+revelOS	65997576292970496	- open	- abierto
+revelOS	65997555719909376	- closed	- cerrado
+revelOS	65997516897431552	- ...	- ...
+revelOS	116982892524646400	[force field control]	[control del campo de fuerza]
+revelOS	65998558741573632	- ERROR	- ERROR
+revelOS	65998551917441024	- fully closed	- totalmente cerrado
+revelOS	119551511490113536	[Logout]	[Cerrar sesión]
+revelOS	125090472799154176	[Section Logs]	[Registros de sección]
+revelOS	134832763470262272	Press space or enter to launch an application.	Presione Espacio o Enter para ejecutar una aplicación.
+revelOS	134832842159599616	[Option 1]	[Opción 1]
+revelOS	134832848161648640	[Option 2]	[Opción 2]
+revelOS	134832864230027264	use the Keyboard to type into the input field.	use el teclado para escribir en el campo de entrada.
+revelOS	134832902519828480	Please type '1234' and press the enter or space key.	Por favor, escriba '1234' y presione Enter o la Barra Espaciadora
+revelOS	134832920924434432	Congratulations on completing the introduction!	¡Felicitaciones por completar la introducción!
+revelOS	134832937626152960	Thanks for working with Revelo Robotics	Gracias por trabajar con Revelo Robotics
+revelOS	134832953975549952	Press the space or enter key to reboot the system with a demo User	Presione Espacio o Enter para reiniciar el sistema con un usuario de prueba
+revelOS	134832973311291392	Welcome to Revel0S	Bienvenido a Revel0S
+revelOS	134832990361137152	navigate the menu using the [w a s d] or the arrow keys.	navegue por el menú usando [w a s d] o las flechas.
+revelOS	134841105315966976	[Reboot]	[Reiniciar]
+revelOS	136602025021059072	- on	- encendido
+revelOS	136601804165787648	- off	- apagado
+revelOS	136602136883146752	[fan control]	[control del ventilador]
+revelOS	136615062222319616	[fan manager]	[administrador del ventilador]
+revelOS	151132698738077696	COMMUNICATIONS ARRAY	COMPLEJO DE COMUNICACIONES
+revelOS	151132714126979072	--------------------------------	--------------------------------
+revelOS	151132870981365760	[TAB {0}/{1}]	[TAB {0}/{1}]
+revelOS	151134282024923136	[BACK]	[VOLVER]
+revelOS	151134316686651392	Power: {0}	Energía: {0}
+revelOS	151134341651148800	Connection: {0}	Conexión: {0}
+revelOS	151134366355599360	Signal: {0} ({1})	Señal: {0} ({1})
+revelOS	151134420583755776	Noise Ratio: {0:0.0}dB	Relación de ruido: {0:0.0}dB
+revelOS	151134447775428608	Signal Source: Approx {0:0.0}km ±1km	Origen de la Señal: Aprox {0:0.0}km ±1km
+revelOS	151134487059279872	Protocol: {0}	Protocolo: {0}
+revelOS	151134509381365760	Carrier Wave: {0}MHz	Onda portadora: {0}MHz
+revelOS	151134530856202240	Last Connection: {0}	Última conexión: {0}
+revelOS	151134555283828736	Last Received Transmission:	Última transmisión recibida:
+revelOS	151134582408392704	----------------------------	----------------------------
+revelOS	151134710007508992	[com array management]	[administración del complejo de comunicaciones]
+revelOS	151145174833737728	FAILED	FALLIDO
+revelOS	151145234451574784	FAINT	TENUE
+revelOS	151145275505422336	WEAK	DÉBIL
+revelOS	151145291120816128	NONE	NINGUNO
+revelOS	151145320682270720	RA-CSW	RA-CSW
+revelOS	151145371659841536	31.05.2194	31.05.2194
+revelOS	172893942658543616	cancel Input by pressing enter or space.	cancele la entrada presionando Enter o Espacio.
+revelOS	172895265059680256	[Next]	[Siguiente]
+revelOS	178322305032302592	[valve control]	[control de válvula]
+revelOS	178678636905934848	[valve]	[válvula]
+revelOS	198227479355895808	[mik logout]	[cerrar sesión de mik]
+revelOS	198227703809880064	do you really want to log out of mik? you cannot undo this action.	¿de verdad desea cerrar sesión en mik? no podrá deshacer esta acción.
+revelOS	900001000000000229	prime chamber for transfiguration	preparar cámara para la transfiguración
+revelOS	900001000000000230	[chamber 1]	[cámara 1]
+revelOS	900001000000000231	select bioshell extensions to install.	seleccione las extensiones bioshell a instalar.
+revelOS	900001000000000232	[wings]	[alas]
+revelOS	900001000000000233	[heat (not available)]	[calor (no disponible)]
+revelOS	900001000000000234	[power (not available)]	[energía (no disponible)]
+revelOS	900001000000000235	transfiguration chamber primed.\ntransfiguration will commence once a shell unit is placed in the chamber.	cámara de transfiguración preparada.\nla transfiguración comenzará en cuanto se coloque una unidad shell en la cámara.
+revelOS	900001000000000237	[transfiguration chamber]	[cámara de transfiguración]
+revelOS	900001000000000238	revelo reminds you: even during an emergency, do not panic.	revelo le recuerda: incluso durante una emergencia, no entre en pánico.
+revelOS	900001000000000239	elevator out of service due to net-split.	ascensor fuera de servicio por net-split.
+revelOS	900001000000000240	core resolution protocol successful.\n\n\nhave a nice day!	protocolo de resolución del núcleo completado con éxito.\n\n\n¡que tenga un buen día!
+revelOS	900001000000000241	[core resolution protocol]	[protocolo de resolución del núcleo]
+Subtitle	448986603520	Hello again.	Hola de nuevo.
+Subtitle	3096280293376	Before testing begins, you must familiarise yourself with the Revelo Robotics operating system	Antes de comenzar las pruebas, ha de familiarizarse con el sistema operativo de Revelo Robotics
+Subtitle	3106845745152	Even if you are already familiar...	Aunque ya esté familiarizado...
+Subtitle	3667448029184	that you will be using extensively during your tests, herafter refered to as "RevelOS"	que utilizará extensivamente durante las pruebas, de ahora en adelante referido como "RevelOS".
+Subtitle	3250995585024	...as it is in wide use accross all administrated layers	...ya que se utiliza ampliamente en todas las capas administradas.
+Subtitle	322460377067520	Congratulations and welcome to the Revelo Robotics testing facility. Thank you for applying to the Revelo Robotics Testing Program. \r	Felicidades y bienvenido a las instalaciones de pruebas de Revelo Robotics. Gracias por inscribirse al programa de pruebas de Revelo Robotics.
+Subtitle	322499379900416	You have been selected to perform physical and mental tests and have been designated as Test Subject 9a131d. \n	Ha sido elegido para realizar pruebas físicas y mentales. Se le ha designado como Sujeto de Pruebas 9a131d.
+Subtitle	322520934428672	You have been in an induced state of suspended sleep for...	Ha estado en un estado de sueño inducido durante...
+Subtitle	322565897367552	[UNINTELLIGIBLE]	[ININTELIGIBLE]
+Subtitle	322660093046784	Before testing, you must agree to our terms of service. By participating in these tests…\r\n	Antes de comenzar los ejercicios, debe confirmar que está de acuerdo con nuestros términos de servicio. Al participar en estos exámenes...
+Subtitle	322706247168000	...Furthermore, you waive any right to file a lawsuit or seek legal compensation in the event of injury, physical harm, psychological distress, or any other adverse effects that may occur during the testing process.\n	...Además, renuncia a cualquier derecho a presentar una demanda o buscar compensación económica en caso de accidentes, daño físico, malestar psicológico o cualquier otro efecto adverso que pueda ocurrir durante las pruebas.
+Subtitle	322767630807040	Please step out of the door and meet your assigned testing supervisor!	¡Por favor, cruce la puerta y prepárese para conocer a su supervisor asignado!
+Subtitle	59294563813732352	Please note that...	Por favor, tenga en cuenta que...
+Subtitle	59294742524637184	[UNINTELLIGIBLE]	[ININTELIGIBLE]
+Subtitle	59298513577226240	Congratulations!	¡Felicidades!
+Subtitle	59294785793077248	Various guidance messages will be displayed on the revelOS enabled device presented to you.	A continuación, aparecerán varios mensajes de ayuda en el dispositivo revelOS frente a usted.
+Subtitle	59298541544845312	You have reached Testing Chamber 17, this means you have successfully accommodated yourself with all previously introduced testing principles	Ha alcanzado la Cámara de Pruebas 17, lo que significa que se ha acostumbrado sin problema a todos los obstáculos introducidos previamente.
+Subtitle	59298578458914816	If you did NOT. absolve the previous tests, please contact your testing supervisor immediately.	En caso de NO haber resuelto los ejercicios anteriores, por favor consulte con su supervisor inmediatamente.
+Subtitle	59300694757912576	The second half of this chamber will introduce the brand new revelo robotics mobile testing platform,	La segunda mitad de esta cámara introducirá la nueva plataforma móvil de pruebas de Revelo Robotics,
+Subtitle	59300782062350336	not to be confused with the revelo robotics static testing platform.	no confundir con la plataforma estática de pruebas de Revelo Robotics.
+Subtitle	59300829470568448	This testing platform has the unique ability to move along a predetermined path,	Esta plataforma de pruebas cuenta con la habilidad única de moverse por un camino preestablecido,
+Subtitle	59300871455551488	Due to previous incidents,	Debido a incidentes previos,
+Subtitle	59300936907665408	please remember that falling off any platform is NOT part of the testing protocol.	por favor, recuerde que caerse de cualquier plataforma NO forma parte del protocolo de pruebas.
+Subtitle	59301887827685376	making traversal harder. 	dificultando su paso.
